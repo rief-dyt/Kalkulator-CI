@@ -22,7 +22,7 @@ Jumlah host  : 254
 
 ## Menjalankan test
 ```
-pytest tests/ -v
+pytest test/ -v
 ```
 
 ## Pipeline CI
