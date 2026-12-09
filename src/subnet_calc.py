@@ -48,7 +48,7 @@ def calculate_subnet(cidr: str) -> dict:
         first = net.network_address
         last = net.broadcast_address
     else:
-        usable = total - 1
+        usable = total - 2
         first = net.network_address + 1
         last = net.broadcast_address - 1
 
